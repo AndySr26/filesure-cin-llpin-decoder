@@ -2,6 +2,8 @@
 
 Batch CIN and LLPIN decoder for Indian business identifiers.
 
+**Live demo:** https://andysr26.github.io/filesure-cin-llpin-decoder/
+
 ## Overview
 
 - **CIN** (Corporate Identification Number): 21-character company identifier, decoded into its parts
@@ -30,5 +32,6 @@ The decoder checks format only. It does not confirm that a company or LLP is reg
 ## Files
 
 - `index.html` - Decoder interface and logic
+- `NOTES.md` - Project notes: design, testing and limitations
 - `.nojekyll` - Disables Jekyll processing on GitHub Pages
 - `ai-chats/` - Directory for AI chat exports
